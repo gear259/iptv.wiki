@@ -14,25 +14,25 @@ log in as root (su root)
 `apt-get install python3, python3-setuptools, git`
 
 ## 3. Download iptv package from git:
-git clone https://github.com/fastogt/iptv && cd iptv && git submodule update --init --recursive && cd build
+`git clone https://github.com/fastogt/iptv && cd iptv && git submodule update --init --recursive && cd build`
 
 ## 4. Install FastoGT python scripts:
-git clone https://github.com/fastogt/pyfastogt && cd pyfastogt && python3 setup.py install && cd ../ && rm -rf pyfastogt
+`git clone https://github.com/fastogt/pyfastogt && cd pyfastogt && python3 setup.py install && cd ../ && rm -rf pyfastogt`
 
 ## 5. Build environment (this take a long time):
-./iptv/build/build_env.py && echo "build finished!"
+`./iptv/build/build_env.py && echo "build finished!"`
 
 ## 6. Get the license key:
-license_gen
+`license_gen`
 
 ## 7. Build service:
-./build.py release 0e4eb3ea92572a4ad627ad27e4a2c14d92916aa2f97b26ada8d108ebd22879d0
+`./build.py release [your key]`
 
-Note: value 0e4eb3ea92572a4ad627ad27e4a2c14d92916aa2f97b26ada8d108ebd22879d0 should be changed to license_gen output
+Example: `./build.py release 0e4eb3ea92572a4ad627ad27e4a2c14d92916aa2f97b26ada8d108ebd22879d0` without brackets
 
 ## 8. Create user:
-useradd -m -U -d /home/iptv_cloud iptv_cloud -s /bin/bash
+`useradd -m -U -d /home/iptv_cloud iptv_cloud -s /bin/bash`
 
 ## 9. Enable and start service:
-systemctl enable streamer_service.service && systemctl start streamer_service.service
+`systemctl enable streamer_service.service && systemctl start streamer_service.service`
 
