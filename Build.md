@@ -5,7 +5,7 @@ Following code is based on Ubuntu 18.  Adjust for your OS environment accordingl
 Your platform can be Virtual Machine or VPS.
 If running from Virtual Machine, it is best to run ifconfig to get the machine IP and SSH to the machine rather than use Vbox console.  This allows easy copy of commands.
 
-## **1. Prerequisite**
+## 1. Prerequisite
 Clean installation of Linux Server: Ubuntu, Debian, AWS (EC2), Fedora, Centos
 log in as root (su root)
 
