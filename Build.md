@@ -18,7 +18,9 @@ log in as root (su root)
 `git submodule update --init --recursive && cd build`
 
 ## 4. Install FastoGT python scripts:
-`git clone https://github.com/fastogt/pyfastogt && cd pyfastogt && python3 setup.py install && cd ../ && rm -rf pyfastogt`
+`git clone https://github.com/fastogt/pyfastogt && cd pyfastogt` 
+
+`python3 setup.py install && cd ../ && rm -rf pyfastogt`
 
 ## 5. Build environment (this take a long time):
 `./iptv/build/build_env.py && echo "build finished!"`
