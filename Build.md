@@ -10,8 +10,8 @@ Clean installation of Linux Server: Ubuntu, Debian, AWS (EC2), Fedora, Centos
 log in as root (su root)
 
 ## **2. Prepare Dependencies **
-apt-get update && apt-get upgrade
-apt-get install python3, python3-setuptools, git
+`apt-get update && apt-get upgrade`
+`apt-get install python3, python3-setuptools, git`
 
 ## 3. Download iptv package from git:
 git clone https://github.com/fastogt/iptv && cd iptv && git submodule update --init --recursive && cd build
