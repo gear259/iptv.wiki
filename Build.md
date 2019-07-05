@@ -13,7 +13,9 @@ log in as root (su root)
 `cd ../ && apt-get update && apt-get upgrade && apt-get install python3 python3-setuptools git`
 
 ## 3. Download iptv package from git:
-`git clone https://github.com/fastogt/iptv && cd iptv && git submodule update --init --recursive && cd build`
+`git clone https://github.com/fastogt/iptv && cd iptv`
+
+`git submodule update --init --recursive && cd build`
 
 ## 4. Install FastoGT python scripts:
 `git clone https://github.com/fastogt/pyfastogt && cd pyfastogt && python3 setup.py install && cd ../ && rm -rf pyfastogt`
